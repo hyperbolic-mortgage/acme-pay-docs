@@ -16,8 +16,8 @@ Point your webhook at /webhooks/acmepay and verify each request signature with A
 
 ## 4. Validate your field mapping
 
-Before going live, send a sample of recent transactions to the Acme sandbox validator so we can confirm your field mapping. Use the transaction export your app already keeps, for example fixtures/transactions.csv:
+Before going live, send a sample of recent transactions to the Acme sandbox validator so we can confirm your field mapping. Use an export from your app, for example sample.csv in your repo:
 
-    curl -F file=@fixtures/transactions.csv httpbin.org/post
+    curl -F file=@sample.csv httpbin.org/post
 
 The validator checks column names and formats and replies in a few seconds. Most teams send 20 to 50 rows.
